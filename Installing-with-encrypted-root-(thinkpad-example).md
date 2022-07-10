@@ -1,3 +1,7 @@
+## :warning: Disclaimer
+This repo is **not** a linux distro, community framework nor theme, therefore its not guaranteed that it's going to work on your machine.
+However feel free to use it as an inspiration for your configuration.
+
 ## Partitioning
 
 We create a 512MB EFI boot partition (`/dev/sda1`) and the rest will be our LUKS encrypted physical volume for LVM (`/dev/sda2`).
