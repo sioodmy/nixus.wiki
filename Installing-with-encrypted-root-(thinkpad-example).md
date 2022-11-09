@@ -40,6 +40,11 @@ We mount the partitions we just created under `/mnt` so we can install NixOS on 
     $ mount /dev/sda1 /mnt/boot
     $ swapon /dev/vg/swap
 
+# Fix "too many files open"
+    
+```
+$ ulimit -n 500000
+```
 # Installation
 
 Enable flakes using `nix-shell -p nixFlakes`.
